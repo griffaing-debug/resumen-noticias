@@ -3,11 +3,11 @@
   <channel>
     <title>Resumen de noticias</title>
     <link>https://github.com/griffaing-debug/resumen-noticias</link>
-    <description>Resumen diario de noticias en audio. Cada episodio se borra a las 48 horas.</description>
+    <description>Resumen diario de noticias en audio. Cada episodio se borra a las 72 horas.</description>
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 26 Nov 2026 10:37:38 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 13:05:21 -0300</lastBuildDate>
     <item>
       <title>Noticias del 26/11/2026</title>
       <description>Noticias del miércoles 25/11/2026 (versión 2 de prueba). Temas: YPF pide el RIGI para Narambuena (Vaca Muerta); exportaciones mineras récord; mercado eléctrico: baterías en el MEM (Res. SE 321 y 322), ENRGE, Aguas Santafesinas y la EPE; pymes: Res. SICyPyME 500 y 501; dólar mayorista arriba de $1.600 y swap con China; ley tributaria 2027 de Santa Fe; RG ARCA 5928; tratamiento de efluentes (Criolani Bauer); estación SIPA de Prefectura en San Lorenzo; IA (GPT-6 y proteínas, agentes); aranceles de EE.UU., escalada con Irán, Ucrania; azida de plomo degradada destruida en Iowa.

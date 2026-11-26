@@ -4,7 +4,7 @@
 Uso: python3 actualizar_feed.py [carpeta_del_repo]
 
 - Toma los MP3 de episodios/ (nombre: noticias-AAAA-MM-DD.mp3).
-- Borra los episodios de más de 48 horas (se quedan los 2 más recientes como máximo).
+- Borra los episodios de más de 72 horas (se quedan los 3 más recientes como máximo).
 - Reescribe feed.xml (RSS 2.0 con etiquetas de iTunes) apuntando a raw.githubusercontent.com.
 - Si existe episodios/noticias-AAAA-MM-DD.txt, lo usa como descripción del episodio.
 """
@@ -21,7 +21,7 @@ REPO = "resumen-noticias"
 RAMA = "main"
 BASE = f"https://raw.githubusercontent.com/{USUARIO}/{REPO}/{RAMA}"
 TZ = dt.timezone(dt.timedelta(hours=-3))
-MAX_EPISODIOS = 2
+MAX_EPISODIOS = 3
 PATRON = re.compile(r"^noticias-(\d{4})-(\d{2})-(\d{2})\.mp3$")
 
 
@@ -52,7 +52,7 @@ def main():
     ahora = dt.datetime.now(TZ)
     conservar, borrar = [], []
     for i, (fecha, nombre) in enumerate(episodios):
-        if i < MAX_EPISODIOS and ahora - fecha < dt.timedelta(hours=48):
+        if i < MAX_EPISODIOS and ahora - fecha < dt.timedelta(hours=72):
             conservar.append((fecha, nombre))
         else:
             borrar.append(nombre)
@@ -86,7 +86,7 @@ def main():
   <channel>
     <title>Resumen de noticias</title>
     <link>https://github.com/{USUARIO}/{REPO}</link>
-    <description>Resumen diario de noticias en audio. Cada episodio se borra a las 48 horas.</description>
+    <description>Resumen diario de noticias en audio. Cada episodio se borra a las 72 horas.</description>
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
