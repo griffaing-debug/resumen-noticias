@@ -1,4 +1,4 @@
-Noticias del miércoles 25/11/2026. Temas: YPF pide el RIGI para Narambuena (Vaca Muerta); exportaciones mineras récord; baterías en el MEM (Res. SE 321 y 322); dólar mayorista arriba de $1.600 y swap con China; ley tributaria 2027 de Santa Fe; RG ARCA 5928; tratamiento de efluentes (Criolani Bauer); estación SIPA de Prefectura en San Lorenzo; IA (GPT-6 y proteínas, agentes); aranceles de EE.UU., escalada con Irán, Ucrania.
+Noticias del miércoles 25/11/2026 (versión 2 de prueba). Temas: YPF pide el RIGI para Narambuena (Vaca Muerta); exportaciones mineras récord; mercado eléctrico: baterías en el MEM (Res. SE 321 y 322), ENRGE, Aguas Santafesinas y la EPE; pymes: Res. SICyPyME 500 y 501; dólar mayorista arriba de $1.600 y swap con China; ley tributaria 2027 de Santa Fe; RG ARCA 5928; tratamiento de efluentes (Criolani Bauer); estación SIPA de Prefectura en San Lorenzo; IA (GPT-6 y proteínas, agentes); aranceles de EE.UU., escalada con Irán, Ucrania; azida de plomo degradada destruida en Iowa.
 
 Fuentes:
 - Río Negro: https://www.rionegro.com.ar/energia/ypf-solicito-el-ingreso-al-rigi-para-narambuena-en-el-norte-de-vaca-muerta-4811694/
@@ -18,3 +18,11 @@ Fuentes:
 - Euronews, aranceles: https://es.euronews.com/2026/11/25/eeuu-propone-nuevos-aranceles-a-14-socios-comerciales-incluida-la-ue
 - Euronews, Irán: https://es.euronews.com/2026/11/25/eeuu-pide-a-sus-ciudadanos-abandonar-iran-y-alerta-de-una-escalada-en-oriente-medio
 - Euronews (archivo del día): https://es.euronews.com/2026/11/25
+- Boletín Oficial, Res. ENRGE 981/2026: https://www.boletinoficial.gob.ar/detalleAviso/primera/350739/20261125
+- Boletín Oficial, Res. ENRGE 986/2026: https://www.boletinoficial.gob.ar/detalleAviso/primera/350740/20261125
+- Boletín Oficial, Res. ENRGE 989/2026: https://www.boletinoficial.gob.ar/detalleAviso/primera/350741/20261125
+- Boletín Oficial, Res. SICyPyME 500/2026: https://www.boletinoficial.gob.ar/detalleAviso/primera/350753/20261125
+- Boletín Oficial, Res. SICyPyME 501/2026: https://www.boletinoficial.gob.ar/detalleAviso/primera/350754/20261125
+- La Capital, Aguas Santafesinas y EPE: https://www.lacapital.com.ar/la-ciudad/afirman-que-aguas-santafesinas-seguira-siendo-cliente-la-epe-n10294129.html
+- Fox News, azida de plomo en Iowa: https://www.foxnews.com/live-news/army-detonation-lead-azide-middletown-iowa-11-25-26
+- CNN, azida de plomo en Iowa: https://www.cnn.com/2026/11/25/us/live-news/iowa-lead-azide-detonation
