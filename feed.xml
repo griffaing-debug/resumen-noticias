@@ -7,7 +7,23 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sun, 29 Nov 2026 20:32:00 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:20:31 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 30/11/2026</title>
+      <description>Noticias del domingo 29/11/2026. Temas: Senado y Diputados (PASO, Carta Orgánica del BCRA); Argentina LNG; IA (boletín RIO Rundown); incendio en antorcha en refinería de El Segundo; Ucrania y refinería rusa. Episodio acotado: la mayoría de las fuentes no cargó.
+
+Fuentes:
+- El Destape, minuto a minuto: https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-29-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-2026112995042
+- El Argentino, resumen de la tarde: https://elargentinodiario.com.ar/resumen/29/11/2026/resumen-de-la-tarde-%C2%B7-29-11/
+- iProfesional, Argentina LNG: https://www.iprofesional.com/energia/468524-argentina-lng-cierra-28-contratos-para-una-inversion-de-us51000-m
+- RIO Rundown, IA: https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure
+- Video El Segundo: https://www.youtube.com/watch?v=hvZnbDLzDY8
+- Bloomberg, Novoshakhtinsk: https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia</description>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-11-30.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-11-30.mp3" length="1868321" type="audio/mpeg"/>
+      <itunes:duration>00:03:53</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 29/11/2026</title>
       <description>Noticias del viernes 27/11/2026 y sábado 28/11/2026. Temas: firma de Argentina LNG (cifras distintas según medios); Tribunal del Mar rechaza pedido argentino contra Sea Lion en Malvinas; gas de Vaca Muerta a Brasil vía Bolivia; tarifas de luz y gas de diciembre; 2,4-D y aplicaciones aéreas (FeArCA, Res. Senasa 373/2026); refinería Bangchak (Bangkok): rotura de intercambiador de calor; Ruta Provincial 96 en General López; policiales de Casilda: marihuana por encomienda desde Misiones; Irán y Ormuz, láser ucraniano, México, Paraguay, Albania; IA.
