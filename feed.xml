@@ -7,7 +7,7 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Tue, 01 Dec 2026 05:18:50 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:02:34 -0300</lastBuildDate>
     <item>
       <title>Noticias del 01/12/2026</title>
       <description>Noticias del lunes 30/11/2026. Temas: bonificaciones de luz y gas para diciembre; pedido de Anthropic y Open Ei Ai de frenar la IA avanzada; avión de detección química de la EPA; España tras las elecciones; Casilda policiales. Episodio acotado: la lectura de páginas estuvo bloqueada y se usaron sólo titulares de búsqueda.
@@ -21,11 +21,12 @@ Fuentes:
 - Bloomberg, Anthropic y Open Ei Ai: https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development
 - WWNO, avión de la EPA: https://www.wwno.org/coastal-desk/2026-11-30/flying-blind-inside-the-decline-of-the-epas-chemical-detection-plane
 - Euronews, España: https://es.euronews.com/2026/11/30/euronews-hoy-las-noticias-del-30-de-noviembre-de-2026-pedro-sanchez-dimite-y-feijoo-sera-e
-- Sur24, Casilda: https://www.sur24.com.ar/noticias/detienen-en-casilda-a-un-hombre-de-51-anos-y-recuperan-elementos-sustraidos-de-una-vivienda</description>
+- Sur24, Casilda: https://www.sur24.com.ar/noticias/detienen-en-casilda-a-un-hombre-de-51-anos-y-recuperan-elementos-sustraidos-de-una-vivienda
+Versión 2: se agregó bloque de economistas (De Pablo, Zuchovicki, Granados, Galíndez) y Ecobiz; sin declaraciones verificadas de los últimos tres días, sin lectura de X ni de Ecobiz.</description>
       <pubDate>Tue, 01 Dec 2026 06:00:00 -0300</pubDate>
       <guid isPermaLink="false">noticias-2026-12-01.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-01.mp3" length="1626114" type="audio/mpeg"/>
-      <itunes:duration>00:03:23</itunes:duration>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-01.mp3" length="1876262" type="audio/mpeg"/>
+      <itunes:duration>00:03:54</itunes:duration>
     </item>
     <item>
       <title>Noticias del 30/11/2026</title>
