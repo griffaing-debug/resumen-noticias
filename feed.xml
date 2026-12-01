@@ -7,7 +7,26 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 30 Nov 2026 05:20:31 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:18:50 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 01/12/2026</title>
+      <description>Noticias del lunes 30/11/2026. Temas: bonificaciones de luz y gas para diciembre; pedido de Anthropic y Open Ei Ai de frenar la IA avanzada; avión de detección química de la EPA; España tras las elecciones; Casilda policiales. Episodio acotado: la lectura de páginas estuvo bloqueada y se usaron sólo titulares de búsqueda.
+
+Fuentes:
+- Infobae, bonificaciones: https://www.infobae.com/economia/2026/11/30/anunciaron-una-bonificacion-del-50-las-tarifas-de-gas-y-las-boletas-de-luz-tendran-un-descuento-del-25-a-quienes-alcanza/
+- Ámbito, bonificaciones: https://www.ambito.com/energia/el-gobierno-extendio-la-bonificacion-del-50-el-gas-y-sumo-un-descuento-extra-del-25-la-electrica-n6350629
+- El Economista, bonificaciones: https://eleconomista.com.ar/economia/sorpresa-tarifas-diciembre-gobierno-anuncio-descuentos-50-25-luz-gas-a-quienes-alcanza-n100026
+- El Destape, bonificaciones: https://www.eldestapeweb.com/economia/bonificaciones-luz-gas-diciembre-usuarios-alcanza-20261130979
+- Elonce, bonificaciones: https://www.elonce.com/politica/subsidios-electricidad-gas-diciembre-2026.htm
+- Bloomberg, Anthropic y Open Ei Ai: https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development
+- WWNO, avión de la EPA: https://www.wwno.org/coastal-desk/2026-11-30/flying-blind-inside-the-decline-of-the-epas-chemical-detection-plane
+- Euronews, España: https://es.euronews.com/2026/11/30/euronews-hoy-las-noticias-del-30-de-noviembre-de-2026-pedro-sanchez-dimite-y-feijoo-sera-e
+- Sur24, Casilda: https://www.sur24.com.ar/noticias/detienen-en-casilda-a-un-hombre-de-51-anos-y-recuperan-elementos-sustraidos-de-una-vivienda</description>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-01.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-01.mp3" length="1626114" type="audio/mpeg"/>
+      <itunes:duration>00:03:23</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 30/11/2026</title>
       <description>Noticias del domingo 29/11/2026. Temas: Senado y Diputados (PASO, Carta Orgánica del BCRA); Argentina LNG; IA (boletín RIO Rundown); incendio en antorcha en refinería de El Segundo; Ucrania y refinería rusa. Episodio acotado: la mayoría de las fuentes no cargó.
@@ -74,28 +93,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-11-29.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-11-29.mp3" length="4376912" type="audio/mpeg"/>
       <itunes:duration>00:09:07</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 27/11/2026</title>
-      <description>Noticias del jueves 26/11/2026. Temas: recesión técnica; Argentina LNG; 2,4-D y aplicaciones aéreas (Res. Senasa 373/2026); explosión en refinería de Bangkok; despidos en Plantium (Villa Constitución); policiales de Casilda; IA (SpaceX, Anthropic); Unión Europea, Ucrania y Corea del Norte.
-
-Fuentes:
-- Euronews, recesión técnica: https://es.euronews.com/2026/11/26/por-que-argentina-ha-entrado-en-recesion-tecnica
-- EconoJournal, Argentina LNG: https://econojournal.com.ar/oilgas/argentina-lng-el-gobierno-aprobo-el-rigi-por-us-50-750-millones/
-- Agrofy News, 2,4-D: https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
-- Bichos de Campo, 2,4-D: https://bichosdecampo.com/los-aplicadores-aereos-quieren-que-senasa-revisen-una-prohibicion-generalizada-para-aplicar-24-d-desde-los-aviones-por-temor-a-la-deriva/
-- De Campo Noticias, 2,4-D: https://www.decamponoticias.com/fitosanitarios-restriccion-uso-de-24-d/
-- Euronews, refinería de Bangkok: https://es.euronews.com/video/2026/11/26/explosion-en-refineria-de-bangkok-provoca-llamas-y-denso-humo
-- La Capital, Plantium: https://www.lacapital.com.ar/la-region/villa-constitucion-un-video-registro-la-angustia-los-110-trabajadores-plantium-al-recibir-sus-telegramas-despido-n10294427.html
-- Rosario3, Villa Eloísa: https://www.rosario3.com/policiales/policia-esta-grave-tras-haber-sido-apunalado-en-el-cuello-en-la-comisaria-de-villa-eloisa-20261124-0042.html
-- Rosario3, evolución del policía: https://www.rosario3.com/policiales/mejora-el-policia-apunalado-en-la-comisaria-de-villa-eloisa-desperto-y-fue-extubado-20261125-0072.html
-- LT23, Villa Eloísa: https://lt23.com.ar/villa-eloisa-un-policia-permanece-grave-tras-ser-apunalado-en-el-cuello-dentro-de-una-comisaria/
-- The Neuron, IA: https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/
-- Euronews, archivo del día: https://es.euronews.com/2026/11/26</description>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-11-27.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-11-27.mp3" length="3101510" type="audio/mpeg"/>
-      <itunes:duration>00:06:27</itunes:duration>
     </item>
   </channel>
 </rss>
