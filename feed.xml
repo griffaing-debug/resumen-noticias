@@ -7,7 +7,18 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 04 Dec 2026 05:11:09 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:10:35 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 05/12/2026</title>
+      <description>Noticias del viernes 04/12/2026. Temas: temas destacados en la red (publicaciones, vacante de gerente de laboratorio); Casilda, economistas, Ecobiz, IA, energía, agroquímicos, pymes, geopolítica y accidentes químicos sin material verificable de ayer. Episodio muy corto: las búsquedas no devolvieron notas con fecha confirmada del 4/12.
+
+Fuentes:
+- iProfesional, Zuchovicki sobre inversiones 2027 (solo titular, fecha no confirmada): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina</description>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-05.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-05.mp3" length="951946" type="audio/mpeg"/>
+      <itunes:duration>00:01:58</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 04/12/2026</title>
       <description>Noticias del jueves 03/12/2026. Temas: temas destacados en la red (ofertas de empleo); Casilda, economistas, Ecobiz, IA, Vaca Muerta, mercado eléctrico, agroquímicos y accidentes químicos sin material verificable de ayer; pymes (informes sin fecha confirmada). Episodio muy corto: las búsquedas no devolvieron notas con fecha confirmada del 3/12 y las páginas no se pudieron leer.
@@ -32,17 +43,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-03.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-03.mp3" length="1248697" type="audio/mpeg"/>
       <itunes:duration>00:02:36</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 02/12/2026</title>
-      <description>Noticias del martes 01/12/2026. Temas: temas destacados en la red (vacantes de gerente de laboratorio); pymes (CAME, dato de octubre); Casilda, economistas y Ecobiz sin material verificable. Episodio muy acotado: las páginas no se pudieron leer y las búsquedas no dieron fechas confirmadas.
-
-Fuentes:
-- Noticias NQN, ventas minoristas pyme de octubre (CAME): https://www.noticiasnqn.com.ar/noticias/2026/11/08/359991-las-ventas-minoristas-pyme-cayeron-1_6por_ciento-interanual-en-octubre</description>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-02.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-02.mp3" length="783299" type="audio/mpeg"/>
-      <itunes:duration>00:01:37</itunes:duration>
     </item>
   </channel>
 </rss>
