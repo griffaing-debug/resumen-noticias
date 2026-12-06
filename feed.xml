@@ -7,7 +7,20 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 05 Dec 2026 05:10:35 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:11:34 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 06/12/2026</title>
+      <description>Noticias del sábado 05/12/2026 (episodio del domingo 06/12/2026). Temas: accidente químico en Comodoro Rivadavia (reportes del 3/12), Vaca Muerta octubre (publicado 27/11), potencia firme (nota del 2/12). Casilda, economistas, Ecobiz, IA, agroquímicos, pymes y geopolítica sin material verificable de ayer. Episodio corto: las búsquedas no devolvieron notas con fecha confirmada del 5/12.
+
+Fuentes:
+- Contexto Tucumán, explosión en planta de Comodoro Rivadavia: https://www.contextotucuman.com/nota/430240/explosion-en-una-planta-quimica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y-haran-una-denuncia-contra-la-empresa.html
+- iProfesional, Vaca Muerta récord octubre: https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723929-barriles-de-crudo-al-dia
+- Energía Estratégica, licitación de potencia firme: https://www.energiaestrategica.com/es/notes/tettamanti-pone-horizonte-a-las-proximas-rondas-de-potencia-firme-de-argentina-sacaremos-la-licitacion-antes-de-fin-de-ano</description>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-06.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-06.mp3" length="1612321" type="audio/mpeg"/>
+      <itunes:duration>00:03:21</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 05/12/2026</title>
       <description>Noticias del viernes 04/12/2026. Temas: temas destacados en la red (publicaciones, vacante de gerente de laboratorio); Casilda, economistas, Ecobiz, IA, energía, agroquímicos, pymes, geopolítica y accidentes químicos sin material verificable de ayer. Episodio muy corto: las búsquedas no devolvieron notas con fecha confirmada del 4/12.
@@ -29,20 +42,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-04.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-04.mp3" length="1006907" type="audio/mpeg"/>
       <itunes:duration>00:02:05</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 03/12/2026</title>
-      <description>Noticias del miércoles 02/12/2026. Temas: temas destacados en la red (logro académico); mercado eléctrico (licitaciones semestrales, nota del 27/11); Vaca Muerta (récord de octubre, solo titular); monotributo (solo titulares). Casilda, economistas, Ecobiz, accidentes químicos y agroquímicos sin material verificable de ayer. Episodio corto: las búsquedas no devolvieron notas con fecha confirmada del 2/12 y las páginas no se pudieron leer.
-
-Fuentes:
-- Noticias NQN, licitaciones cada seis meses y contratos a 15 años: https://www.noticiasnqn.com.ar/noticias/2026/11/27/362505-licitaciones-cada-seis-meses-y-contratos-por-15-anos-como-buscan-reforzar-el-sistema-electrico
-- iProfesional, récord de Vaca Muerta en Neuquén (titular): https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723929-barriles-de-crudo-al-dia
-- Más Energía (LM Neuquén), récord en octubre: https://mase.lmneuquen.com/produccion/neuquen-supero-los-723000-barriles-petroleo-diarios-y-rompio-un-nuevo-record-octubre-n1262794
-- iProfesional, monotributo desde diciembre (titular): https://www.iprofesional.com/impuestos/469207-monotributo-arca-escalas-topes-e-importes-desde-diciembre-2026</description>
-      <pubDate>Thu, 03 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-03.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-03.mp3" length="1248697" type="audio/mpeg"/>
-      <itunes:duration>00:02:36</itunes:duration>
     </item>
   </channel>
 </rss>
