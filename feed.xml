@@ -7,7 +7,20 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sun, 06 Dec 2026 05:11:34 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:11:11 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 07/12/2026</title>
+      <description>Noticias del domingo 06/12/2026 (episodio del lunes 07/12/2026). Temas: Vaca Muerta récord (nota del 4/12, solo titular), licitaciones eléctricas semestrales (titular, fecha no confirmada). Casilda, economistas, Ecobiz, IA, agroquímicos, pymes, geopolítica y accidentes sin material verificable de ayer. Episodio corto.
+
+Fuentes:
+- Noticias NQN, Vaca Muerta récord de petróleo (4/12): https://www.noticiasnqn.com/noticias/2026/12/04/363494-vaca-muerta-impulso-un-nuevo-record-historico-de-produccion-de-petroleo-en-argentina
+- iProfesional, licitaciones semestrales para evitar cortes de luz (solo titular): https://www.iprofesional.com/energia/470230-el-gobierno-lanzo-licitaciones-semestrales-para-evitar-cortes-de-luz
+- iProfesional, Vaca Muerta octubre: https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723929-barriles-de-crudo-al-dia</description>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-07.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-07.mp3" length="978277" type="audio/mpeg"/>
+      <itunes:duration>00:02:02</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 06/12/2026</title>
       <description>Noticias del sábado 05/12/2026 (episodio del domingo 06/12/2026). Temas: accidente químico en Comodoro Rivadavia (reportes del 3/12), Vaca Muerta octubre (publicado 27/11), potencia firme (nota del 2/12). Casilda, economistas, Ecobiz, IA, agroquímicos, pymes y geopolítica sin material verificable de ayer. Episodio corto: las búsquedas no devolvieron notas con fecha confirmada del 5/12.
@@ -31,17 +44,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-05.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-05.mp3" length="951946" type="audio/mpeg"/>
       <itunes:duration>00:01:58</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 04/12/2026</title>
-      <description>Noticias del jueves 03/12/2026. Temas: temas destacados en la red (ofertas de empleo); Casilda, economistas, Ecobiz, IA, Vaca Muerta, mercado eléctrico, agroquímicos y accidentes químicos sin material verificable de ayer; pymes (informes sin fecha confirmada). Episodio muy corto: las búsquedas no devolvieron notas con fecha confirmada del 3/12 y las páginas no se pudieron leer.
-
-Fuentes:
-- Forbes Argentina, pymes industriales (fecha no confirmada): https://www.forbesargentina.com/negocios/pymes-15-fabricas-ya-enfrenta-embargos-arca-deudas-impositivas-n101394/amp</description>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-04.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-04.mp3" length="1006907" type="audio/mpeg"/>
-      <itunes:duration>00:02:05</itunes:duration>
     </item>
   </channel>
 </rss>
