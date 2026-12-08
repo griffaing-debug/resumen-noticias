@@ -7,7 +7,21 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 07 Dec 2026 05:11:11 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:10:34 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 08/12/2026</title>
+      <description>Noticias del lunes 07/12/2026 (episodio del martes 08/12/2026). Temas: pronósticos de economistas del BCRA sobre el dólar (solo titular), accidente químico Pecom en Comodoro Rivadavia (reportes del 3/12, sin novedades). Casilda, economistas, Ecobiz, IA, agroquímicos, Vaca Muerta, mercado eléctrico, pymes, Santa Fe y geopolítica sin material verificable de ayer. Episodio corto.
+
+Fuentes:
+- iProfesional, pronósticos del BCRA de 45 economistas sobre el dólar (solo titular): https://www.iprofesional.com/finanzas/471139-el-bcra-difundio-nuevos-pronosticos-de-45-economistas-sobre-dolar
+- Canal 26, proyecciones del REM para cierre de 2026 (5/12, solo titular): https://www.canal26.com/economia/2026/12/05/las-proyecciones-de-los-analistas-del-banco-central-para-el-cierre-del-2026-que-espera-el-mercado-para-el-crecimiento-dolar-e-inflacion/
+- Euronews, incendio en planta de Pecom (4/12): https://es.euronews.com/2026/12/04/incendio-y-explosiones-arrasan-planta-quimica-de-pecom-en-la-patagonia-argentina
+- Contexto Tucumán, residuos al mar y denuncia (3-4/12): https://www.contextotucuman.com/nota/430240/explosion-en-una-planta-quimica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y-haran-una-denuncia-contra-la-empresa.html</description>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-08.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-08.mp3" length="1219857" type="audio/mpeg"/>
+      <itunes:duration>00:02:32</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 07/12/2026</title>
       <description>Noticias del domingo 06/12/2026 (episodio del lunes 07/12/2026). Temas: Vaca Muerta récord (nota del 4/12, solo titular), licitaciones eléctricas semestrales (titular, fecha no confirmada). Casilda, economistas, Ecobiz, IA, agroquímicos, pymes, geopolítica y accidentes sin material verificable de ayer. Episodio corto.
@@ -33,17 +47,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-06.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-06.mp3" length="1612321" type="audio/mpeg"/>
       <itunes:duration>00:03:21</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 05/12/2026</title>
-      <description>Noticias del viernes 04/12/2026. Temas: temas destacados en la red (publicaciones, vacante de gerente de laboratorio); Casilda, economistas, Ecobiz, IA, energía, agroquímicos, pymes, geopolítica y accidentes químicos sin material verificable de ayer. Episodio muy corto: las búsquedas no devolvieron notas con fecha confirmada del 4/12.
-
-Fuentes:
-- iProfesional, Zuchovicki sobre inversiones 2027 (solo titular, fecha no confirmada): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina</description>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-05.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-05.mp3" length="951946" type="audio/mpeg"/>
-      <itunes:duration>00:01:58</itunes:duration>
     </item>
   </channel>
 </rss>
