@@ -7,7 +7,21 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Tue, 08 Dec 2026 05:10:34 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:16:36 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 09/12/2026</title>
+      <description>Noticias del martes 08/12/2026 (feriado; episodio del miércoles 09/12/2026). Temas: reclamo de Cammesa por fondos del Tesoro (nota del 4/12), Santa Fe: baja de Ingresos Brutos logístico y proyecto Santa Fe Bio (nota del 1/12), De Pablo sobre dólar e inflación (6/12), medidas anti-inflación (solo titular). Casilda, Zuchovicki, Granados, Galíndez, Ecobiz, IA, agroquímicos, geopolítica y accidentes sin material verificable. Episodio corto.
+
+Fuentes:
+- Perfil, Cammesa reclama fondos al Gobierno (4/12): https://www.perfil.com/noticias/amp/economia/alta-tension-cammesa-reclamo-al-gobierno-fondos-para-pagar-a-los-generadores-de-electricidad-aZQdm4z6qJxJ.phtml
+- La Capital, Boom ganadero / Ingresos Brutos / Santa Fe Bio (1/12): https://lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html
+- iProfesional, De Pablo sobre dólar 2027 (6/12): https://www.iprofesional.com/economia/471203-dolar-2027-que-espera-juan-carlos-de-pablo-y-que-recomendo-a-los-empresarios
+- Canal 26, medidas contra la inflación (6/12, solo titular): https://www.canal26.com/economia/2026/12/06/inflacion-las-3-medidas-que-tomo-el-gobierno-para-contener-los-precios-en-diciembre-y-cerrar-el-2026-cerca-del-30/</description>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-09.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-09.mp3" length="1394146" type="audio/mpeg"/>
+      <itunes:duration>00:02:54</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 08/12/2026</title>
       <description>Noticias del lunes 07/12/2026 (episodio del martes 08/12/2026). Temas: pronósticos de economistas del BCRA sobre el dólar (solo titular), accidente químico Pecom en Comodoro Rivadavia (reportes del 3/12, sin novedades). Casilda, economistas, Ecobiz, IA, agroquímicos, Vaca Muerta, mercado eléctrico, pymes, Santa Fe y geopolítica sin material verificable de ayer. Episodio corto.
@@ -34,19 +48,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-07.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-07.mp3" length="978277" type="audio/mpeg"/>
       <itunes:duration>00:02:02</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 06/12/2026</title>
-      <description>Noticias del sábado 05/12/2026 (episodio del domingo 06/12/2026). Temas: accidente químico en Comodoro Rivadavia (reportes del 3/12), Vaca Muerta octubre (publicado 27/11), potencia firme (nota del 2/12). Casilda, economistas, Ecobiz, IA, agroquímicos, pymes y geopolítica sin material verificable de ayer. Episodio corto: las búsquedas no devolvieron notas con fecha confirmada del 5/12.
-
-Fuentes:
-- Contexto Tucumán, explosión en planta de Comodoro Rivadavia: https://www.contextotucuman.com/nota/430240/explosion-en-una-planta-quimica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y-haran-una-denuncia-contra-la-empresa.html
-- iProfesional, Vaca Muerta récord octubre: https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723929-barriles-de-crudo-al-dia
-- Energía Estratégica, licitación de potencia firme: https://www.energiaestrategica.com/es/notes/tettamanti-pone-horizonte-a-las-proximas-rondas-de-potencia-firme-de-argentina-sacaremos-la-licitacion-antes-de-fin-de-ano</description>
-      <pubDate>Sun, 06 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-06.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-06.mp3" length="1612321" type="audio/mpeg"/>
-      <itunes:duration>00:03:21</itunes:duration>
     </item>
   </channel>
 </rss>
