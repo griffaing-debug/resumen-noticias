@@ -7,7 +7,21 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Wed, 09 Dec 2026 05:16:36 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:12:36 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 10/12/2026</title>
+      <description>Noticias del jueves 10/12/2026. Temas: récord de petróleo en Neuquén (octubre), restricción del Senasa al 2,4-D aéreo y reclamo de cámaras agroaéreas, Granados sobre Vaca Muerta y mercados. Casilda (sin novedades verificables), De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, accidentes, mercado eléctrico, pymes y geopolítica sin material verificable. Episodio corto.
+
+Fuentes:
+- iProfesional, récord Vaca Muerta en Neuquén (27/11): https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723-929-barriles-de-crudo-al-dia
+- Agrofy News, 2,4-D sin aplicación aérea, FeArCA pide revisar (25/11): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
+- Diario Panorama, Granados sobre Vaca Muerta y mercados (1/12): https://diariopanorama.com/noticia/574768/vaca-muerta-mercados-recuerdo-corralito-analisis-economico-osvaldo-granados
+- Diario Panorama, Granados sobre expectativas electorales (20/11): https://diariopanorama.com/noticia/573597/para-granados-la-economia-esta-condicionada-expectativas-electorales</description>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-10.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-10.mp3" length="1835929" type="audio/mpeg"/>
+      <itunes:duration>00:03:49</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 09/12/2026</title>
       <description>Noticias del martes 08/12/2026 (feriado; episodio del miércoles 09/12/2026). Temas: reclamo de Cammesa por fondos del Tesoro (nota del 4/12), Santa Fe: baja de Ingresos Brutos logístico y proyecto Santa Fe Bio (nota del 1/12), De Pablo sobre dólar e inflación (6/12), medidas anti-inflación (solo titular). Casilda, Zuchovicki, Granados, Galíndez, Ecobiz, IA, agroquímicos, geopolítica y accidentes sin material verificable. Episodio corto.
@@ -35,19 +49,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-08.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-08.mp3" length="1219857" type="audio/mpeg"/>
       <itunes:duration>00:02:32</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 07/12/2026</title>
-      <description>Noticias del domingo 06/12/2026 (episodio del lunes 07/12/2026). Temas: Vaca Muerta récord (nota del 4/12, solo titular), licitaciones eléctricas semestrales (titular, fecha no confirmada). Casilda, economistas, Ecobiz, IA, agroquímicos, pymes, geopolítica y accidentes sin material verificable de ayer. Episodio corto.
-
-Fuentes:
-- Noticias NQN, Vaca Muerta récord de petróleo (4/12): https://www.noticiasnqn.com/noticias/2026/12/04/363494-vaca-muerta-impulso-un-nuevo-record-historico-de-produccion-de-petroleo-en-argentina
-- iProfesional, licitaciones semestrales para evitar cortes de luz (solo titular): https://www.iprofesional.com/energia/470230-el-gobierno-lanzo-licitaciones-semestrales-para-evitar-cortes-de-luz
-- iProfesional, Vaca Muerta octubre: https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723929-barriles-de-crudo-al-dia</description>
-      <pubDate>Mon, 07 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-07.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-07.mp3" length="978277" type="audio/mpeg"/>
-      <itunes:duration>00:02:02</itunes:duration>
     </item>
   </channel>
 </rss>
