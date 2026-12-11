@@ -7,7 +7,20 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 10 Dec 2026 05:12:36 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:11:15 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 11/12/2026</title>
+      <description>Noticias del viernes 11/12/2026. Temas: SerCA, licitaciones semestrales de confiabilidad eléctrica (27/11), Granados sobre dolarización (26/11), titulares de Euronews (7/12). Casilda (sin novedades verificables), De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, agroquímicos, Vaca Muerta, pymes y accidentes sin material verificable. Episodio corto.
+
+Fuentes:
+- iProfesional, Energía lanza licitaciones semestrales y contratos a 15 años, SerCA (27/11): https://www.iprofesional.com/energia/470230-el-gobierno-lanzo-licitaciones-semestrales-para-evitar-cortes-de-luz
+- Diario Panorama, Granados: compras de dólares y dolarización (26/11): https://diariopanorama.com/noticia/574226/argentinos-estamos-dolarizados-se-compran-1900-millones-todos-meses
+- Euronews, archivo del 7/12 (solo titulares): https://www.euronews.com/2026/12/07</description>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-11.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-11.mp3" length="1303658" type="audio/mpeg"/>
+      <itunes:duration>00:02:42</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 10/12/2026</title>
       <description>Noticias del jueves 10/12/2026. Temas: récord de petróleo en Neuquén (octubre), restricción del Senasa al 2,4-D aéreo y reclamo de cámaras agroaéreas, Granados sobre Vaca Muerta y mercados. Casilda (sin novedades verificables), De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, accidentes, mercado eléctrico, pymes y geopolítica sin material verificable. Episodio corto.
@@ -35,20 +48,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-09.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-09.mp3" length="1394146" type="audio/mpeg"/>
       <itunes:duration>00:02:54</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 08/12/2026</title>
-      <description>Noticias del lunes 07/12/2026 (episodio del martes 08/12/2026). Temas: pronósticos de economistas del BCRA sobre el dólar (solo titular), accidente químico Pecom en Comodoro Rivadavia (reportes del 3/12, sin novedades). Casilda, economistas, Ecobiz, IA, agroquímicos, Vaca Muerta, mercado eléctrico, pymes, Santa Fe y geopolítica sin material verificable de ayer. Episodio corto.
-
-Fuentes:
-- iProfesional, pronósticos del BCRA de 45 economistas sobre el dólar (solo titular): https://www.iprofesional.com/finanzas/471139-el-bcra-difundio-nuevos-pronosticos-de-45-economistas-sobre-dolar
-- Canal 26, proyecciones del REM para cierre de 2026 (5/12, solo titular): https://www.canal26.com/economia/2026/12/05/las-proyecciones-de-los-analistas-del-banco-central-para-el-cierre-del-2026-que-espera-el-mercado-para-el-crecimiento-dolar-e-inflacion/
-- Euronews, incendio en planta de Pecom (4/12): https://es.euronews.com/2026/12/04/incendio-y-explosiones-arrasan-planta-quimica-de-pecom-en-la-patagonia-argentina
-- Contexto Tucumán, residuos al mar y denuncia (3-4/12): https://www.contextotucuman.com/nota/430240/explosion-en-una-planta-quimica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y-haran-una-denuncia-contra-la-empresa.html</description>
-      <pubDate>Tue, 08 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-08.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-08.mp3" length="1219857" type="audio/mpeg"/>
-      <itunes:duration>00:02:32</itunes:duration>
     </item>
   </channel>
 </rss>
