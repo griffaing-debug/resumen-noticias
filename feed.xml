@@ -7,7 +7,23 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 11 Dec 2026 05:11:15 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:13:14 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 12/12/2026</title>
+      <description>Noticias del sábado 12/12/2026. Temas: explosión en planta de Pecom en Comodoro Rivadavia, récord nacional de petróleo en octubre, reclamo de Cammesa al Tesoro, ventas minoristas pyme de CAME, Euronews (euro digital, Kaliningrado), Granados. Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA y agroquímicos sin material verificable.
+
+Fuentes:
+- Contexto Tucumán, explosión en planta química de Comodoro Rivadavia (3/12): https://www.contextotucuman.com/nota/430240/explosion-en-una-planta-quimica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y-haran-una-denuncia-contra-la-empresa.html
+- iProfesional, récord petrolero nacional en octubre (7/12): https://www.iprofesional.com/energia/471243-nuevo-record-de-produccion-petrolera-con-el-millon-de-barriles-a-la-vista
+- Perfil, Cammesa reclama fondos al Gobierno (4/12): https://www.perfil.com/economia/alta-tension-cammesa-reclamo-al-gobierno-fondos-para-pagar-a-los-generadores-de-electricidad-aZQdm4z6qJxJ
+- Diario Panorama, ventas minoristas pyme CAME (6/12): https://www.diariopanorama.com/noticia/575358/ventas-minoristas-pyme-volvieron-caer-noviembre-acumulan-baja-19porciento-2026
+- Euronews Hoy (10/12): https://es.euronews.com/2026/12/10/euronews-hoy-las-noticias-del-jueves-10-de-diciembre-de-2026-europa-acuerda-el-marco-del-e
+- Diario Panorama, Granados sobre balance económico (10/12): https://www.diariopanorama.com/noticia/575741/osvaldo-granados-analizo-balance-economico-gobierno-advirtio-sobre-perdida-poder-adquisitivo</description>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-12.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-12.mp3" length="2896501" type="audio/mpeg"/>
+      <itunes:duration>00:06:02</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 11/12/2026</title>
       <description>Noticias del viernes 11/12/2026. Temas: SerCA, licitaciones semestrales de confiabilidad eléctrica (27/11), Granados sobre dolarización (26/11), titulares de Euronews (7/12). Casilda (sin novedades verificables), De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, agroquímicos, Vaca Muerta, pymes y accidentes sin material verificable. Episodio corto.
@@ -34,20 +50,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-10.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-10.mp3" length="1835929" type="audio/mpeg"/>
       <itunes:duration>00:03:49</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 09/12/2026</title>
-      <description>Noticias del martes 08/12/2026 (feriado; episodio del miércoles 09/12/2026). Temas: reclamo de Cammesa por fondos del Tesoro (nota del 4/12), Santa Fe: baja de Ingresos Brutos logístico y proyecto Santa Fe Bio (nota del 1/12), De Pablo sobre dólar e inflación (6/12), medidas anti-inflación (solo titular). Casilda, Zuchovicki, Granados, Galíndez, Ecobiz, IA, agroquímicos, geopolítica y accidentes sin material verificable. Episodio corto.
-
-Fuentes:
-- Perfil, Cammesa reclama fondos al Gobierno (4/12): https://www.perfil.com/noticias/amp/economia/alta-tension-cammesa-reclamo-al-gobierno-fondos-para-pagar-a-los-generadores-de-electricidad-aZQdm4z6qJxJ.phtml
-- La Capital, Boom ganadero / Ingresos Brutos / Santa Fe Bio (1/12): https://lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html
-- iProfesional, De Pablo sobre dólar 2027 (6/12): https://www.iprofesional.com/economia/471203-dolar-2027-que-espera-juan-carlos-de-pablo-y-que-recomendo-a-los-empresarios
-- Canal 26, medidas contra la inflación (6/12, solo titular): https://www.canal26.com/economia/2026/12/06/inflacion-las-3-medidas-que-tomo-el-gobierno-para-contener-los-precios-en-diciembre-y-cerrar-el-2026-cerca-del-30/</description>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-09.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-09.mp3" length="1394146" type="audio/mpeg"/>
-      <itunes:duration>00:02:54</itunes:duration>
     </item>
   </channel>
 </rss>
