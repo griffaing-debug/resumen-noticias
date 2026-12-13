@@ -7,7 +7,23 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 12 Dec 2026 05:13:14 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:12:58 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 13/12/2026</title>
+      <description>Noticias del domingo 13/12/2026. Temas: dólar en máximo nominal y expectativas (REM), De Pablo sobre dólar 2027, Granados sobre riesgo país y superávit comercial, datos de Ecobiz. Casilda, Zuchovicki, Galíndez, IA, agroquímicos, Vaca Muerta, mercado eléctrico, pymes y accidentes sin material nuevo verificable. Episodio corto.
+
+Fuentes:
+- Diario Panorama, dólar récord y expectativas 2027 (10/12): https://www.diariopanorama.com/noticia/575789/dolar-alcanzo-nuevo-record-cuanto-espera-mercado-cotice-primeros-meses-2027
+- iProfesional, dólar mayorista y elecciones 2027 (11/12): https://www.iprofesional.com/finanzas/471851-dolar-mayorista-salto-inestabilidad-alerta-mercado-diciembre-2026.amp
+- Contexto Tucumán, dólar cuarto día consecutivo (10/12): https://www.contextotucuman.com/nota/430879/el-dolar-subio-por-cuarto-dia-consecutivo-que-espera-el-mercado-para-los-primeros-meses-de-2027.html
+- iProfesional, De Pablo sobre dólar 2027 (6/12): https://www.iprofesional.com/economia/471203-dolar-2027-que-espera-juan-carlos-de-pablo-y-que-recomendo-a-los-empresarios
+- Diario Panorama, Granados sobre riesgo país y pobreza (9/12): https://www.diariopanorama.com/noticia/575619/osvaldo-granados-analizo-baja-riesgo-pais-medicion-pobreza-rumbo-economico
+- Ecobiz, portada (sin fecha): https://ecobiz.com.ar/</description>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-13.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-13.mp3" length="2069986" type="audio/mpeg"/>
+      <itunes:duration>00:04:18</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 12/12/2026</title>
       <description>Noticias del sábado 12/12/2026. Temas: explosión en planta de Pecom en Comodoro Rivadavia, récord nacional de petróleo en octubre, reclamo de Cammesa al Tesoro, ventas minoristas pyme de CAME, Euronews (euro digital, Kaliningrado), Granados. Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA y agroquímicos sin material verificable.
@@ -36,20 +52,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-11.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-11.mp3" length="1303658" type="audio/mpeg"/>
       <itunes:duration>00:02:42</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 10/12/2026</title>
-      <description>Noticias del jueves 10/12/2026. Temas: récord de petróleo en Neuquén (octubre), restricción del Senasa al 2,4-D aéreo y reclamo de cámaras agroaéreas, Granados sobre Vaca Muerta y mercados. Casilda (sin novedades verificables), De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, accidentes, mercado eléctrico, pymes y geopolítica sin material verificable. Episodio corto.
-
-Fuentes:
-- iProfesional, récord Vaca Muerta en Neuquén (27/11): https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723-929-barriles-de-crudo-al-dia
-- Agrofy News, 2,4-D sin aplicación aérea, FeArCA pide revisar (25/11): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
-- Diario Panorama, Granados sobre Vaca Muerta y mercados (1/12): https://diariopanorama.com/noticia/574768/vaca-muerta-mercados-recuerdo-corralito-analisis-economico-osvaldo-granados
-- Diario Panorama, Granados sobre expectativas electorales (20/11): https://diariopanorama.com/noticia/573597/para-granados-la-economia-esta-condicionada-expectativas-electorales</description>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-10.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-10.mp3" length="1835929" type="audio/mpeg"/>
-      <itunes:duration>00:03:49</itunes:duration>
     </item>
   </channel>
 </rss>
