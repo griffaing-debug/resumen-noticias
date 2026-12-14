@@ -7,7 +7,21 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sun, 13 Dec 2026 05:12:58 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:13:01 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 14/12/2026</title>
+      <description>Noticias del lunes 14/12/2026. Temas: Vaca Muerta (Neuquén, octubre), renovables y potencia (CEA, SerCA), 2,4-D y aplicación aérea, Zuchovicki. Casilda, De Pablo, Granados, Galíndez, Ecobiz, IA, pymes y accidentes sin material nuevo verificable.
+
+Fuentes:
+- iProfesional, récord Vaca Muerta en Neuquén (27/11): https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723-929-barriles-de-crudo-al-dia
+- Energía Estratégica, reconocimiento de potencia renovable (10/12): https://www.energiaestrategica.com/energiaestrategica/es/notes/la-cea-pone-la-mira-en-el-reconocimiento-de-potencia-renovable-en-argentina-tras-un-2026-positivo-con-mas-estabilidad-fiscal
+- Agrofy News, 2,4-D sin aplicación aérea (25/11): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
+- iProfesional, Zuchovicki sobre inversiones 2027 (27/11): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina</description>
+      <pubDate>Mon, 14 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-14.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-14.mp3" length="2118261" type="audio/mpeg"/>
+      <itunes:duration>00:04:24</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 13/12/2026</title>
       <description>Noticias del domingo 13/12/2026. Temas: dólar en máximo nominal y expectativas (REM), De Pablo sobre dólar 2027, Granados sobre riesgo país y superávit comercial, datos de Ecobiz. Casilda, Zuchovicki, Galíndez, IA, agroquímicos, Vaca Muerta, mercado eléctrico, pymes y accidentes sin material nuevo verificable. Episodio corto.
@@ -39,19 +53,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-12.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-12.mp3" length="2896501" type="audio/mpeg"/>
       <itunes:duration>00:06:02</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 11/12/2026</title>
-      <description>Noticias del viernes 11/12/2026. Temas: SerCA, licitaciones semestrales de confiabilidad eléctrica (27/11), Granados sobre dolarización (26/11), titulares de Euronews (7/12). Casilda (sin novedades verificables), De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, agroquímicos, Vaca Muerta, pymes y accidentes sin material verificable. Episodio corto.
-
-Fuentes:
-- iProfesional, Energía lanza licitaciones semestrales y contratos a 15 años, SerCA (27/11): https://www.iprofesional.com/energia/470230-el-gobierno-lanzo-licitaciones-semestrales-para-evitar-cortes-de-luz
-- Diario Panorama, Granados: compras de dólares y dolarización (26/11): https://diariopanorama.com/noticia/574226/argentinos-estamos-dolarizados-se-compran-1900-millones-todos-meses
-- Euronews, archivo del 7/12 (solo titulares): https://www.euronews.com/2026/12/07</description>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-11.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-11.mp3" length="1303658" type="audio/mpeg"/>
-      <itunes:duration>00:02:42</itunes:duration>
     </item>
   </channel>
 </rss>
