@@ -7,7 +7,22 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Wed, 16 Dec 2026 05:13:05 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:13:04 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 17/12/2026</title>
+      <description>Noticias del jueves 17/12/2026. Temas: 2,4-D y aplicación aérea/drones (Senasa, FeArCA), Granados (Vaca Muerta, mercados, pobreza). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, minería, energía, geopolítica, accidentes, Santa Fe y ARCA sin material nuevo verificable.
+
+Fuentes:
+- Agrofy News, 2,4-D sin aplicación aérea, reclamo de FeArCA (25/11/2026): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
+- Bichos de Campo, drones y Senasa, antecedente (30/09/2024): https://bichosdecampo.com/drones-aplicadores-senasa-habilito-el-proceso-para-autorizar-que-productos-fitosanitarios-puedan-ser-aplicados-mediante-estos-dispositivos
+- Diario Panorama, Granados: Vaca Muerta, mercados y corralito (1/12/2026): https://diariopanorama.com/noticia/574768/vaca-muerta-mercados-recuerdo-corralito-analisis-economico-osvaldo-granados
+- Diario Panorama, Granados: el Gobierno habla del futuro (3/12/2026): https://diariopanorama.com/noticia/574988/gobierno-habla-futuro-porque-realidad-economica-presente-muy-dificil
+- La Capital, industria y comercio de Santa Fe, contexto (2/3/2026): https://www.lacapital.com.ar/economia/dramatico-alerta-la-industria-y-el-comercio-el-impacto-la-crisis-n10247176.html</description>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-17.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-17.mp3" length="2295684" type="audio/mpeg"/>
+      <itunes:duration>00:04:46</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 16/12/2026</title>
       <description>Noticias del miércoles 16/12/2026. Temas: inversiones en Vaca Muerta, SerCA y licitaciones de potencia firme, Granados, geopolítica (Putin, Ucrania, euro digital). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, agroquímicos, accidentes, Santa Fe y ARCA sin material nuevo verificable.
@@ -41,20 +56,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-15.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-15.mp3" length="3584670" type="audio/mpeg"/>
       <itunes:duration>00:07:28</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 14/12/2026</title>
-      <description>Noticias del lunes 14/12/2026. Temas: Vaca Muerta (Neuquén, octubre), renovables y potencia (CEA, SerCA), 2,4-D y aplicación aérea, Zuchovicki. Casilda, De Pablo, Granados, Galíndez, Ecobiz, IA, pymes y accidentes sin material nuevo verificable.
-
-Fuentes:
-- iProfesional, récord Vaca Muerta en Neuquén (27/11): https://www.iprofesional.com/energia/470208-vaca-muerta-record-neuquen-produjo-723-929-barriles-de-crudo-al-dia
-- Energía Estratégica, reconocimiento de potencia renovable (10/12): https://www.energiaestrategica.com/energiaestrategica/es/notes/la-cea-pone-la-mira-en-el-reconocimiento-de-potencia-renovable-en-argentina-tras-un-2026-positivo-con-mas-estabilidad-fiscal
-- Agrofy News, 2,4-D sin aplicación aérea (25/11): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
-- iProfesional, Zuchovicki sobre inversiones 2027 (27/11): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina</description>
-      <pubDate>Mon, 14 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-14.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-14.mp3" length="2118261" type="audio/mpeg"/>
-      <itunes:duration>00:04:24</itunes:duration>
     </item>
   </channel>
 </rss>
