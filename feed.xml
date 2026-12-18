@@ -7,7 +7,26 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 17 Dec 2026 05:13:04 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:14:15 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 18/12/2026</title>
+      <description>Noticias del viernes 18/12/2026. Temas: petróleo récord y Vaca Muerta, dólar e intervención oficial, Granados, pymes (CAME), Senasa res. 952/2026, accidentes (Pecom Comodoro Rivadavia, LyondellBasell Houston). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, minería, mercado eléctrico, Santa Fe, ARCA y geopolítica sin material nuevo verificable.
+
+Fuentes:
+- Diario Panorama, récord petrolero y Vaca Muerta (11/12/2026): https://www.diariopanorama.com/noticia/575905/record-petrolero-argentina-produccion-supero-millon-barriles-diarios-gracias-vaca-muerta
+- iProfesional, Caputo y el dólar en diciembre (7/12/2026): https://www.iprofesional.com/economia/471148-caputo-pone-toda-la-artilleria-para-contener-al-dolar-en-diciembre.amp
+- Diario Panorama, dólar récord y REM (10/12/2026): https://www.diariopanorama.com/noticia/575789/dolar-alcanzo-nuevo-record-cuanto-espera-mercado-cotice-primeros-meses-2027
+- Diario Panorama, Granados balance económico (10/12/2026): https://www.diariopanorama.com/noticia/575741/osvaldo-granados-analizo-balance-economico-gobierno-advirtio-sobre-perdida-poder-adquisitivo
+- Diario Panorama, ventas minoristas pyme noviembre (solo titular, sin fecha confirmada): https://www.diariopanorama.com/noticia/575358/ventas-minoristas-pyme-volvieron-caer-noviembre-acumulan-baja-19porciento-2026
+- CIRA, Senasa Resolución 952/2026 (16/11/2026): https://www.cira.org.ar/?p=27125
+- Latin Times, incendio Pecom Comodoro Rivadavia (3/12/2026): https://www.latintimes.com/pecom-chemical-plant-fire-argentina-air-quality-602181
+- KOMO, incendio LyondellBasell Channelview (16/12/2026): https://komonews.com/news/nation-world/video-massive-flames-shoot-out-of-houston-area-petrochemical-complex-flames-smoke-plumes-road-closures-shelter-in-place
+- Fire Engineering, explosión MOL Tiszaújváros (sin fecha): https://www.fireengineering.com/?p=719302</description>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-18.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-18.mp3" length="3657604" type="audio/mpeg"/>
+      <itunes:duration>00:07:37</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 17/12/2026</title>
       <description>Noticias del jueves 17/12/2026. Temas: 2,4-D y aplicación aérea/drones (Senasa, FeArCA), Granados (Vaca Muerta, mercados, pobreza). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, minería, energía, geopolítica, accidentes, Santa Fe y ARCA sin material nuevo verificable.
@@ -36,26 +55,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-16.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-16.mp3" length="2493588" type="audio/mpeg"/>
       <itunes:duration>00:05:11</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 15/12/2026</title>
-      <description>Noticias del martes 15/12/2026. Temas: producción de petróleo (octubre), minería e inversiones RIGI, CAMMESA y licitación de potencia firme (SerCA), ventas pyme CAME, incendio en planta Pecom (Comodoro Rivadavia), Granados, Galíndez (Run Run). Casilda, De Pablo, Zuchovicki, Ecobiz, IA, agroquímicos y geopolítica sin material nuevo verificable.
-
-Fuentes:
-- Sitio Andino, producción petrolera récord (12/12): https://www.sitioandino.com.ar/economia/puede-argentina-producir-dos-millones-barriles-petroleo-dia-n5735432
-- El Cronista, mineras adelantan inversiones (3/12): https://www.cronista.com/negocios/dos-grandes-mineras-adelantan-inversiones-en-el-pais-para-aprovechar-precios-muy-favorables/
-- Perfil, CAMMESA reclama fondos (4/12): https://www.perfil.com/noticias/amp/economia/alta-tension-cammesa-reclamo-al-gobierno-fondos-para-pagar-a-los-generadores-de-electricidad-aZQdm4z6qJxJ.phtml
-- Energía Estratégica, licitación potencia firme (2/12): https://energiaestrategica.com/energiaestrategica/es/notes/tettamanti-pone-horizonte-a-las-proximas-rondas-de-potencia-firme-de-argentina-sacaremos-la-licitacion-antes-de-fin-de-ano
-- Diario Panorama, ventas pyme CAME noviembre (6/12): https://www.diariopanorama.com/noticia/575358/ventas-minoristas-pyme-volvieron-caer-noviembre-acumulan-baja-19porciento-2026
-- Contexto Tucumán, explosión planta química Comodoro Rivadavia (3/12): https://www.contextotucuman.com/nota/430240/explosion-en-una-planta-quimica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y-haran-una-denuncia-contra-la-empresa.html
-- Diario Panorama, Granados balance económico (10/12): https://www.diariopanorama.com/noticia/575741/osvaldo-granados-analizo-balance-economico-gobierno-advirtio-sobre-perdida-poder-adquisitivo
-- Rosario3, Run Run: tren urbano, Inalpa, caso Herrera (13/12): https://www.rosario3.com/-economia-negocios-agro-/run-run-el-tren-urbano-se-fue-marzo-golpe-a-golpe-entre-accionistas-por-inalpa-y-el-gran-dilema-del-caso-herrera-20261213-0004.html
-- Rosario3, La Fluvial (14/12): https://www.rosario3.com/-economia-negocios-agro-/restaurante-top-un-crucero-para-viajes-por-el-parana-y-reformas-al-mobiliario-las-novedades-que-se-vienen-en-la-fluvial-20261214-0017.html
-- Rosario3, industria del juicio laboral (11/12): https://www.rosario3.com/-economia-negocios-agro-/industria-del-juicio-laboral-empresarios-y-fiscales-estrechan-lazos-frente-a-potenciales-fraudes-laborales-20261211-0067.html</description>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-15.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-15.mp3" length="3584670" type="audio/mpeg"/>
-      <itunes:duration>00:07:28</itunes:duration>
     </item>
   </channel>
 </rss>
