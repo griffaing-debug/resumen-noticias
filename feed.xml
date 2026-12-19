@@ -7,7 +7,23 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 18 Dec 2026 05:14:15 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:13:12 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 19/12/2026</title>
+      <description>Noticias del sábado 19/12/2026. Temas: inflación y dólar (Granados, De Pablo, Zuchovicki), mercado eléctrico (Serca), geopolítica (Euronews). Casilda, Galíndez, Ecobiz, IA, ingeniería química, minería, agroquímicos, Santa Fe y accidentes sin material nuevo verificable.
+
+Fuentes:
+- Diario Panorama, Granados: inflación de noviembre 1,5% (17/12/2026): https://www.diariopanorama.com/noticia/576420/inflacion-15porciento-estaba-dentro-previsiones-economistas
+- iProfesional, De Pablo: dólar 2027 (6/12/2026): https://www.iprofesional.com/economia/471203-dolar-2027-que-espera-juan-carlos-de-pablo-y-que-recomendo-a-los-empresarios
+- iProfesional, el año del dólar perdedor y REM (15/12/2026): https://www.iprofesional.com/finanzas/472155-ahorrar-dolares-peso-gano-ganancia-inesperada-diciembre-2026.amp
+- iProfesional, Zuchovicki: inversiones 2027 (27/11/2026): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina
+- iProfesional, licitaciones semestrales Serca (27/11/2026): https://www.iprofesional.com/energia/470230-el-gobierno-lanzo-licitaciones-semestrales-para-evitar-cortes-de-luz.amp
+- Euronews, archivo de noticias (15/12/2026): https://es.euronews.com/2026/12/15</description>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-19.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-19.mp3" length="2293386" type="audio/mpeg"/>
+      <itunes:duration>00:04:46</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 18/12/2026</title>
       <description>Noticias del viernes 18/12/2026. Temas: petróleo récord y Vaca Muerta, dólar e intervención oficial, Granados, pymes (CAME), Senasa res. 952/2026, accidentes (Pecom Comodoro Rivadavia, LyondellBasell Houston). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, minería, mercado eléctrico, Santa Fe, ARCA y geopolítica sin material nuevo verificable.
@@ -41,20 +57,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-17.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-17.mp3" length="2295684" type="audio/mpeg"/>
       <itunes:duration>00:04:46</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 16/12/2026</title>
-      <description>Noticias del miércoles 16/12/2026. Temas: inversiones en Vaca Muerta, SerCA y licitaciones de potencia firme, Granados, geopolítica (Putin, Ucrania, euro digital). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, agroquímicos, accidentes, Santa Fe y ARCA sin material nuevo verificable.
-
-Fuentes:
-- iProfesional, inversiones Vaca Muerta tras anuncio de YPF (30/11): https://www.iprofesional.com/energia/470521-la-tormenta-de-dolares-que-preve-vaca-muerta-tras-historico-anuncio-de-ypf
-- iProfesional, licitaciones semestrales SerCA (27/11): https://www.iprofesional.com/energia/470230-el-gobierno-lanzo-licitaciones-semestrales-para-evitar-cortes-de-luz.amp
-- Diario Panorama, Granados sobre riesgo país (9/12): https://diariopanorama.com/noticia/575619/osvaldo-granados-analizo-baja-riesgo-pais-medicion-pobreza-rumbo-economico
-- Euronews, Putin Línea Directa y euro digital (10/12): https://es.euronews.com/2026/12/10/putin-celebra-su-linea-directa-mientras-sus-cifras-sobre-ucrania-no-cuadran</description>
-      <pubDate>Wed, 16 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-16.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-16.mp3" length="2493588" type="audio/mpeg"/>
-      <itunes:duration>00:05:11</itunes:duration>
     </item>
   </channel>
 </rss>
