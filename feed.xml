@@ -7,7 +7,19 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sun, 20 Dec 2026 05:12:43 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:13:20 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 21/12/2026</title>
+      <description>Noticias del lunes 21/12/2026. Temas: Senasa res. 956/2026 (promotores de crecimiento veterinarios, ractopamina), accidentes (LyondellBasell Channelview, actualización). Casilda, De Pablo, Zuchovicki, Granados, Galíndez, Ecobiz, IA, minería, mercado eléctrico, pymes, Santa Fe, ARCA y geopolítica sin material nuevo verificable.
+
+Fuentes:
+- Argentina.gob.ar, Senasa Resolución 956/2026 (BO 18/11/2026): https://www.argentina.gob.ar/normativa/nacional/norma-432352/texto
+- PlasticsToday, LyondellBasell Channelview (17/12/2026): https://www.plasticstoday.com/resin-pricing/resin-markets-watch-lyb-channelview-fire-fallout</description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-21.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-21.mp3" length="2335390" type="audio/mpeg"/>
+      <itunes:duration>00:04:51</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 20/12/2026</title>
       <description>Noticias del domingo 20/12/2026. Temas: renovables y mercado eléctrico (CEA, potencia firme, Serca, Alma Sadi), geopolítica (Euronews, solo titulares), Granados (riesgo país). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, ingeniería química, agroquímicos, minería, pymes, Santa Fe, ARCA y accidentes sin material nuevo verificable.
@@ -40,25 +52,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-19.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-19.mp3" length="2293386" type="audio/mpeg"/>
       <itunes:duration>00:04:46</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 18/12/2026</title>
-      <description>Noticias del viernes 18/12/2026. Temas: petróleo récord y Vaca Muerta, dólar e intervención oficial, Granados, pymes (CAME), Senasa res. 952/2026, accidentes (Pecom Comodoro Rivadavia, LyondellBasell Houston). Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, minería, mercado eléctrico, Santa Fe, ARCA y geopolítica sin material nuevo verificable.
-
-Fuentes:
-- Diario Panorama, récord petrolero y Vaca Muerta (11/12/2026): https://www.diariopanorama.com/noticia/575905/record-petrolero-argentina-produccion-supero-millon-barriles-diarios-gracias-vaca-muerta
-- iProfesional, Caputo y el dólar en diciembre (7/12/2026): https://www.iprofesional.com/economia/471148-caputo-pone-toda-la-artilleria-para-contener-al-dolar-en-diciembre.amp
-- Diario Panorama, dólar récord y REM (10/12/2026): https://www.diariopanorama.com/noticia/575789/dolar-alcanzo-nuevo-record-cuanto-espera-mercado-cotice-primeros-meses-2027
-- Diario Panorama, Granados balance económico (10/12/2026): https://www.diariopanorama.com/noticia/575741/osvaldo-granados-analizo-balance-economico-gobierno-advirtio-sobre-perdida-poder-adquisitivo
-- Diario Panorama, ventas minoristas pyme noviembre (solo titular, sin fecha confirmada): https://www.diariopanorama.com/noticia/575358/ventas-minoristas-pyme-volvieron-caer-noviembre-acumulan-baja-19porciento-2026
-- CIRA, Senasa Resolución 952/2026 (16/11/2026): https://www.cira.org.ar/?p=27125
-- Latin Times, incendio Pecom Comodoro Rivadavia (3/12/2026): https://www.latintimes.com/pecom-chemical-plant-fire-argentina-air-quality-602181
-- KOMO, incendio LyondellBasell Channelview (16/12/2026): https://komonews.com/news/nation-world/video-massive-flames-shoot-out-of-houston-area-petrochemical-complex-flames-smoke-plumes-road-closures-shelter-in-place
-- Fire Engineering, explosión MOL Tiszaújváros (sin fecha): https://www.fireengineering.com/?p=719302</description>
-      <pubDate>Fri, 18 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-18.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-18.mp3" length="3657604" type="audio/mpeg"/>
-      <itunes:duration>00:07:37</itunes:duration>
     </item>
   </channel>
 </rss>
