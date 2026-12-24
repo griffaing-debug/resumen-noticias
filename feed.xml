@@ -7,7 +7,35 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Wed, 23 Dec 2026 05:15:47 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:16:22 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 24/12/2026</title>
+      <description>Noticias del jueves 24/12/2026. Temas: cadena nacional de Milei y Congreso (reforma electoral, Súper RIGI), mercados (riesgo país, reservas, EMAE), vencimientos ARCA, pymes (CAME noviembre), inteligencia artificial (Opus 5.6/Sonnet 5.6, OpenAI Voyager/GPT-Ada, restricción de chips), 2,4-D y drones, demanda eléctrica, minería (Súper RIGI), geopolítica (Trump/Irán, UE-Ucrania), seguridad de procesos (CSB, Catalyst Refiners). Casilda, economistas (salvo Zuchovicki, nota del 27/11), Ecobiz, Santa Fe, Vaca Muerta, renovables y química sin material nuevo verificable. Boletines oficiales no revisados de forma directa.
+
+Fuentes:
+- Ámbito, cadena nacional de Milei (22/12/2026): https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854/amp
+- La Gaceta, cadena nacional (22/12/2026): https://www.lagaceta.com.ar/nota/1168090/politica/cadena-nacional-javier-milei-en-vivo-segui-mensaje-fin-ano-presidente.html
+- La Capital, mercado y reservas (22/12/2026): https://www.lacapital.com.ar/economia/mercado-subio-el-riesgo-pais-y-las-reservas-cortaron-once-jornadas-alzas-n10299081.html
+- Invertir Online, Noticias de Mercado (rueda 22/12/2026): https://www.invertironline.com/posts/reportes/rdm-noticiasdemercado-22-12-2026
+- Página 12, riesgo país (23/12/2026, solo titular y bajada): https://www.pagina12.com.ar/2026/12/22/el-riesgo-pais-volvio-al-alza/
+- iProfesional, vencimientos ARCA (11/12/2026): https://www.iprofesional.com/impuestos/471760-arca-adelanta-vencimientos-de-impuestos-al-23-de-diciembre-cuales-son.amp
+- La Capital, ventas minoristas pyme CAME (6/12/2026): https://lacapital.com.ar/economia/las-ventas-minoristas-pymes-bajaron-12-interanual-noviembre-n10296108.html
+- La Nación / Europa Press, Opus 5.6 y Sonnet 5.6 (22/12/2026): https://www.lanacion.com.ar/tecnologia/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-nid22122026/
+- DataCamp, OpenAI Voyager y GPT-Ada (actualizada 21/12/2026): https://www.datacamp.com/es/blog/openai-voyager-and-gpt-ada
+- Agrofy News, 2,4-D y aplicación aérea (25/11/2026): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
+- Agrofy News, drones y deriva, Aapresid (2/12/2026): https://news.agrofy.com.ar/noticia/217105/50000-mas-3-millones-hectareas-drones-crecieron-muy-rapido-campo-todavia-falta-saber-cuanta-deriva-g
+- El Ancasti, demanda eléctrica Catamarca (22/12/2026): https://www.elancasti.com.ar/informacion-general/catamarca-quedo-al-borde-batir-su-record-historico-consumo-electrico-n628470
+- Reporte Minero, Súper RIGI (21/12/2026): https://www.reporteminero.cl/noticia/noticias/2026/12/argentina-super-rigi-mineria-inversiones-cobre-litio
+- O Povo / Agência Estado, Trump e Irán (22/12/2026): https://www.opovo.com.br/noticias/mundo/2026/12/22/trump-sugere-fim-proximo-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia.html
+- Euronews, cumbre UE (17/12/2026): https://es.euronews.com/2026/12/17/los-lideres-de-la-ue-responden-a-trump-nadie-quiere-mas-la-paz-que-ucrania
+- Chemical Processing, CSB y Catalyst Refiners (14/8/2026): https://www.chemicalprocessing.com/industrynews/news/55398212/csb-flags-decommissioning-hazards-after-fatal-west-virginia-h2s-release
+- iProfesional, Zuchovicki y 2027 (27/11/2026): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina
+- La Capital, Casilda (24/4/2026, no contada como novedad): https://www.lacapital.com.ar/la-region/demoraron-un-adolescente-instigar-amenazas-falsas-una-escuela-casilda-n10255894.html</description>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-24.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-24.mp3" length="6518744" type="audio/mpeg"/>
+      <itunes:duration>00:13:34</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 23/12/2026</title>
       <description>Noticias del miércoles 23/12/2026. Temas: Congreso (Diputados sanciona Presupuesto 2027 y Súper RIGI, cabotaje, juego ilegal), inflación de noviembre, YPF y RIGI en Vaca Muerta, industria química y petroquímica, renovables (CEA), pymes (Observatorio PyME, contexto), geopolítica (treguas en Ucrania, UE), accidente en fábrica de explosivos en Serbia (solo titular). Casilda, economistas, Ecobiz, IA y agroquímicos sin material nuevo verificable. Boletines oficiales no revisados de forma directa.
@@ -65,36 +93,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-22.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-22.mp3" length="5762029" type="audio/mpeg"/>
       <itunes:duration>00:12:00</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 21/12/2026</title>
-      <description>Noticias del lunes 21/12/2026. Temas: mercados y reservas (riesgo país, swap, FMI), petróleo y Vaca Muerta, 2,4-D y aplicación aérea (Senasa 373/2026), accidentes (LyondellBasell Channelview, Pecom Comodoro Rivadavia), elecciones en Santa Fe, vencimientos ARCA, pymes (solo titulares), geopolítica (Euronews, Ucrania), Granados. Casilda, De Pablo, Zuchovicki, Galíndez, Ecobiz, IA, minería y renovables sin material nuevo verificable. Domingo con poco material: varias notas son de días anteriores y se aclaran con su fecha.
-
-Fuentes:
-- Invertir Online, Noticias de Mercado (18/12/2026, publicado 19/12): https://www.invertironline.com/posts/reportes/rdm-noticiasdemercado-18-12-2026
-- Dolarhoy, riesgo país 877 y compras del BCRA (rueda del 16/12/2026): https://dolarhoy.com/herramientas-de-inversion/el-riesgo-pais-cerro-en-877-puntos-su-menor-nivel-en-un-mes-y-el-bcra-compro-us-175-millones-2026121711470
-- Letra P, reservas y meta del FMI (3/12/2026): https://www.letrap.com.ar/letrae/economia-finanzas/reservas-al-banco-central-le-faltan-us-1450-millones-cumplir-la-meta-fin-ano-del-fmi-n5428740
-- Diario Panorama, récord petrolero (11/12/2026): https://www.diariopanorama.com/noticia/575905/record-petrolero-argentina-produccion-supero-millon-barriles-diarios-gracias-vaca-muerta
-- iProfesional, inversiones en Vaca Muerta (30/11/2026): https://www.iprofesional.com/energia/470521-la-tormenta-de-dolares-que-preve-vaca-muerta-tras-historico-anuncio-de-ypf.amp
-- Agrofy News, 2,4-D y aplicadores aéreos (25/11/2026): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
-- Bichos de Campo, drones en Santa Fe (13/3/2026, antecedente): https://bichosdecampo.com/santa-fe-actualizo-las-regulaciones-para-el-uso-de-drones-agricolas-y-avanza-hacia-la-digitalizacion-de-los-tramites/
-- Inspenet, LyondellBasell Channelview (17/12/2026): https://inspenet.com/en/news/lyondellbasell-channelview-fire/
-- Emol/EFE, explosión Pecom Comodoro Rivadavia (4/12/2026): https://emol.com/noticias/Internacional/2026/12/04/1219114/explosion-petroquimica-patagonia-argentina-contaminacion.html
-- Contexto Tucumán (cita Clarín), Pecom (3/12/2026): https://www.contextotucuman.com/nota/430240/explosi-n-en-una-planta-qu-mica-de-comodoro-rivadavia-los-residuos-llegaron-al-mar-y-har-n-una-denuncia-contra-la-empresa.html
-- Perfil, elecciones Santa Fe 2027 (1/12/2026): https://www.perfil.com/noticias/amp/politica/santa-fe-desdobla-sus-elecciones-pullaro-fijo-las-paso-para-el-18-de-abril-y-las-generales-para-el-13-de-junio-de-2027-alz608X88d0f.phtml
-- Conclusión, acto de la UCR (11/12/2026): https://www.conclusion.com.ar/politica/lanzamos-la-candidatura-de-pullaro-para-seguir-gobernando-santa-fe-definiciones-en-el-acto-de-la-ucr/12/2026/
-- La Capital, verano político en Santa Fe (7/12/2026): https://www.lacapital.com.ar/suscriptores/primeros-calores-del-verano-politico-santa-fe-n10295854
-- La Derecha Diario, vencimientos ARCA (3/12/2026): https://derechadiario.com.ar/negocios-finanzas/arca-confirmo-vencimientos-diciembre-2026-pagan-autonomos-monotributistas-empleadores
-- Perfil y Diario Panorama, ventas minoristas pyme CAME, solo titulares (inicio de diciembre): https://www.diariopanorama.com/noticia/575358/ventas-minoristas-pyme-volvieron-caer-noviembre-acumulan-baja-19porciento-2026
-- Euronews, archivo del 18/12/2026 (solo titulares): https://es.euronews.com/2026/12/18
-- Euronews, tregua en Ucrania (11/12/2026): https://es.euronews.com/2026/12/11/trump-anuncia-tregua-ucrania-ano-nuevo-navidad-ortodoxa-intercambio-3404-prisioneros
-- Conclusión, Kremlin y negociaciones (7/12/2026): https://www.conclusion.com.ar/internacionales/rusia-posterga-un-acuerdo-al-afirmar-que-no-hay-fecha-para-negociar-con-ucrania-antes-de-2027/12/2026/
-- Diario Panorama, Granados (10/12/2026): https://www.diariopanorama.com/noticia/575741/osvaldo-granados-analizo-balance-economico-gobierno-advirtio-sobre-perdida-poder-adquisitivo
-- Diario Panorama, Granados (11/12/2026): https://www.diariopanorama.com/noticia/575845/granados-anticipo-inflacion-18porciento-analizo-senales-alerta-dejo-techint-para-2027</description>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-21.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-21.mp3" length="6477993" type="audio/mpeg"/>
-      <itunes:duration>00:13:29</itunes:duration>
     </item>
   </channel>
 </rss>
