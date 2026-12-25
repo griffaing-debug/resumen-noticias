@@ -7,7 +7,32 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 24 Dec 2026 05:16:22 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:15:58 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 25/12/2026</title>
+      <description>Noticias del viernes 25/12/2026. Temas: decreto 1525/2026 y combustibles, mercados y reservas, cadena nacional de Milei, Presupuesto 2027 y Súper RIGI, reforma electoral, control de exportación de chips de IA (Senado de EE.UU.), incendio LyondellBasell Channelview, treguas en Ucrania (contexto), Casilda, economistas y Ecobiz sin novedades verificables. Jornada de Nochebuena con poca actividad; la mayoría de las notas son de días previos.
+
+Fuentes:
+- Ámbito, decreto 1525/2026 combustibles (23/12/2026): https://www.ambito.com/energia/el-gobierno-postergo-febrero-el-aumento-los-impuestos-los-combustibles-n6358922
+- El Litoral, decreto 1525/2026 (23/12/2026): https://www.ellitoral.com/economia/combustibles-impuestos-a-los-nafta-gasoil-boletin-oficial-decreto-1525-2026-arca_0_MVWftpOrHH.html
+- Río Negro, dólar y riesgo país (23/12/2026): https://www.rionegro.com.ar/economia/dolar-y-riesgo-pais-hoy-como-reacciona-el-mercado-tras-los-us120-000-millones-que-anuncio-javier-milei-para-2027-4846753/?amp=1
+- Invertir Online, Noticias de Mercado (cierre 23/12/2026): https://www.invertironline.com/posts/reportes/rdm-noticiasdemercado-23-12-2026
+- Dolarhoy, cadena nacional y Caputo (sin fecha declarada; URL sugiere 23/12/2026): https://dolarhoy.com/economia/milei-prometio-un-2027-sin-turbulencias-pero-caputo-sigue-buscando-dolares-donde-sea-20261223125400
+- C5N, reforma electoral y PASO (16/12/2026): https://www.c5n.com/politica/el-gobierno-convirtio-ley-la-reforma-electoral-no-habra-paso-2027-n257263
+- Ámbito, Senado de EE.UU. y chips (21/12/2026): https://www.ambito.com/economia/el-senado-eeuu-aprueba-una-ley-control-exportaciones-chips-los-temores-el-caso-nvidia-n6358022
+- HSE Blog, LyondellBasell Channelview (17/12/2026): https://www.hseblog.com/news/lyondellbasell-channelview-fire/
+- Geo TV, LyondellBasell Channelview (17/12/2026): https://www.geo.tv/latest/695354-lyondellbasell-channelview-fire-update-what-we-know-about-the-north-plant-blaze
+- Euronews, tregua en Ucrania (11/12/2026): https://es.euronews.com/2026/12/11/trump-anuncia-tregua-ucrania-ano-nuevo-navidad-ortodoxa-intercambio-3404-prisioneros
+- Conclusión, Rusia y negociaciones (7/12/2026): https://www.conclusion.com.ar/internacionales/rusia-posterga-un-acuerdo-al-afirmar-que-no-hay-fecha-para-negociar-con-ucrania-antes-de-2027/12/2026/
+- Agrofy News, 2,4-D y aplicación aérea (25/11/2026, ya contada): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
+- La Capital, ventas pyme CAME (6/12/2026): https://lacapital.com.ar/economia/las-ventas-minoristas-pymes-bajaron-12-interanual-noviembre-n10296108.html
+- iProfesional, Zuchovicki (27/11/2026, ya contada): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina
+- Casilda (notas viejas, no contadas): La Capital 27/2/2026 y El Litoral 23/4/2026 y 6/2/2023</description>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-25.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-25.mp3" length="5942378" type="audio/mpeg"/>
+      <itunes:duration>00:12:22</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 24/12/2026</title>
       <description>Noticias del jueves 24/12/2026. Temas: cadena nacional de Milei y Congreso (reforma electoral, Súper RIGI), mercados (riesgo país, reservas, EMAE), vencimientos ARCA, pymes (CAME noviembre), inteligencia artificial (Opus 5.6/Sonnet 5.6, OpenAI Voyager/GPT-Ada, restricción de chips), 2,4-D y drones, demanda eléctrica, minería (Súper RIGI), geopolítica (Trump/Irán, UE-Ucrania), seguridad de procesos (CSB, Catalyst Refiners). Casilda, economistas (salvo Zuchovicki, nota del 27/11), Ecobiz, Santa Fe, Vaca Muerta, renovables y química sin material nuevo verificable. Boletines oficiales no revisados de forma directa.
@@ -64,35 +89,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-23.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-23.mp3" length="5684706" type="audio/mpeg"/>
       <itunes:duration>00:11:50</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 22/12/2026</title>
-      <description>Noticias del martes 22/12/2026. Temas: Congreso (Presupuesto 2027, Súper RIGI, cierre de extraordinarias), riesgo país y reservas, tarifas eléctricas, petróleo y Vaca Muerta, Compañía Mega (RIGI), geopolítica (treguas navideñas en Ucrania), accidentes (LyondellBasell Channelview, Pecom Comodoro Rivadavia), economistas (De Pablo, Zuchovicki), datos de impacto Ecobiz. Casilda, Galíndez, IA, minería, renovables, agroquímicos, pymes y Santa Fe sin material nuevo verificable. Lunes con poco material: varias notas son de días anteriores y se aclaran con su fecha.
-
-Fuentes:
-- Parlamentario, cierre de extraordinarias (20/12/2026): https://www.parlamentario.com/2026/12/20/el-oficialismo-va-por-un-cierre-de-ano-a-toda-maquina-en-el-congreso/
-- Conclusión, semana en el Congreso (20/12/2026): https://www.conclusion.com.ar/politica/el-congreso-se-prepara-para-una-semana-convulsionada-que-temas-tratara-en-el-cierre-de-ano/12/2026/
-- Diario Panorama, Presupuesto 2027 (19/12/2026): https://www.diariopanorama.com/noticia/576861/gobierno-busca-cerrar-ano-aprobacion-presupuesto-2027-otra-victoria-congreso
-- Dolarhoy, riesgo país 816 y reservas (rueda del 17/12/2026, sin fecha declarada): https://dolarhoy.com/herramientas-de-inversion/el-riesgo-pais-se-desplomo-7-hasta-816-puntos-y-las-reservas-del-bcra-tocaron-un-maximo-desde-2019-2026121813260
-- Invertir Online, Noticias de Mercado (16/12/2026): https://www.invertironline.com/posts/reportes/rdm-noticiasdemercado-16-12-2026
-- Blog del Contador, tarifas Edenor y Edesur (1/12/2026): https://blogdelcontador.com.ar/luz-gas-diciembre-2026-cuadros-tarifarios-edenor-edesur/?amp=1
-- Cholila Online, récord petrolero (20/12/2026): https://cholilaonline.ar/2026/12/record-petrolero-argentina-2026-millon-barriles-vaca-muerta.html
-- Ámbito, Compañía Mega RIGI (fecha inconsistente, no confirmada): https://www.ambito.com/energia/el-gobierno-aprobo-una-inversion-compania-mega-us360-millones-el-rigi-n6305884
-- Euronews, treguas navideñas (14/12/2026): https://euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires
-- Latin Times, treguas y canje (14/12/2026): https://www.latintimes.com/espanol/rusia-ucrania-treguas-canje-prisioneros-547042
-- Euronews, archivo del 15/12/2026 (resumen parcial): https://es.euronews.com/2026/12/15
-- Plastics Today, LyondellBasell Channelview (17/12/2026): https://www.plasticstoday.com/resin-pricing/resin-markets-watch-lyb-channelview-fire-fallout
-- Inspenet, LyondellBasell Channelview (17/12/2026): https://inspenet.com/en/news/lyondellbasell-channelview-fire/
-- Latin Times, Pecom Comodoro Rivadavia (3/12/2026): https://www.latintimes.com/espanol/incendio-planta-quimica-pecom-546520
-- iProfesional, De Pablo y dólar 2027 (6/12/2026): https://www.iprofesional.com/economia/471203-dolar-2027-que-espera-juan-carlos-de-pablo-y-que-recomendo-a-los-empresarios.amp
-- iProfesional, Zuchovicki (27/11/2026): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina.amp
-- Ecobiz, Aluar parque eólico La Flecha (23/10/2026): https://ecobiz.com.ar/nota/1727-Aluar-puso-a-girar-las-aspas-del-parque-eolico-mas-grande-de-la-Argentina
-- Ecobiz, Grupo Dinosaurio parque solar (11/9/2026): https://ecobiz.com.ar/nota/1652-Grupo-cordobes-pone-us-30-M-para-dar-luz-al-mayor-parque-solar-de-la-provincia
-- Ecobiz, Coral Energía parque híbrido (7/8/2026): https://ecobiz.com.ar/nota/1654-Coral-llega-a-la-Patagonia-con-su-primer-parque-solar-hibrido</description>
-      <pubDate>Tue, 22 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-22.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-22.mp3" length="5762029" type="audio/mpeg"/>
-      <itunes:duration>00:12:00</itunes:duration>
     </item>
   </channel>
 </rss>
