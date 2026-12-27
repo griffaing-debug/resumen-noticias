@@ -7,7 +7,31 @@
     <language>es-ar</language>
     <itunes:author>Resumen de noticias</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 26 Dec 2026 05:17:44 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:12:13 -0300</lastBuildDate>
+    <item>
+      <title>Noticias del 27/12/2026</title>
+      <description>Noticias del domingo 27/12/2026. Temas: Vaca Muerta cierra 2026 con récords (EFE y Bloomberg Línea), ventas pymes de Navidad (CAME), reservas del BCRA y dólar, monotributo enero 2027 (actualización), Milei (mensaje de Navidad, entrevista y caso Libra), ciberataques e IA, geopolítica (tregua EE.UU.-China, Ormuz, Pakistán, Venezuela, Guterres). Casilda, economistas, Ecobiz, agroquímicos, renovables, mercado eléctrico y accidentes industriales sin material nuevo verificable. Sábado posterior a Navidad con poca actividad; boletines oficiales no revisados de forma directa.
+
+Fuentes:
+- Swissinfo / EFE, Vaca Muerta cuádruple récord (25/12/2026): https://www.swissinfo.ch/spa/vaca-muerta-cierra-un-2026-de-cu%c3%a1druple-r%c3%a9cord-y-apuntala-el-perfil-petrolero-de-argentina/92596556
+- Metro Puerto Rico / EFE, Vaca Muerta (25/12/2026): https://www.metro.pr/noticias/2026/12/25/vaca-muerta-impulsa-a-argentina-a-un-record-de-produccion-de-petroleo/
+- Bloomberg Línea, Vaca Muerta e inversiones RIGI (24/12/2026): https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/
+- C5N, ventas pymes Navidad CAME (25/12/2026): https://www.c5n.com/economia/navidad-2026-las-ventas-pymes-subieron-01-pero-no-cambiaron-el-panorama-n258060
+- Ámbito, dólar y reservas (23/12/2026): https://www.ambito.com/finanzas/el-dolar-enfrenta-su-ultima-rueda-antes-navidad-el-discurso-javier-milei-y-la-aprobacion-del-presupuesto-2027-n6358934
+- Bloomberg Línea, monotributo enero 2027 (23/12/2026): https://www.bloomberglinea.com/latinoamerica/argentina/monotributo-2027-por-que-en-enero-se-paga-la-misma-cuota-y-cuando-llegan-las-nuevas-escalas-de-arca/
+- Página 12, mensaje de Navidad de Milei, solo titular y bajada (25/12/2026): https://www.pagina12.com.ar/2026/12/25/en-su-mensaje-de-navidad-milei-anticipo-un-2027-electoral-y-volvio-a-celebrar-su-gestion/
+- La Nación, repercusiones entrevista de Milei (24/12/2026): https://lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026
+- Infobae, columna sobre ciberataques e IA (24/12/2026): https://infobae.com/opinion/2026/12/24/2026-entre-los-ciberataques-y-la-singularidad
+- Euronews, archivo de titulares (24/12/2026, solo titulares): https://es.euronews.com/2026/12/24
+- El Debate, balance geopolítico 2026 (25/12/2026): https://www.eldebate.com/internacional/20261225/fechas-han-marcado-este-2026-captura-maduro-fin-netanyahu-israel_493985.html
+- iProfesional, Zuchovicki (27/11/2026, contexto): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina
+- La Capital, cadena de la carne y Santa Fe (01/12/2026, contexto): https://www.lacapital.com.ar/agro/boom-ganadero-la-cadena-la-carne-busca-el-equilibrio-n10294649.html
+- Energía Estratégica, renovables 2025 (28/01/2026, contexto): https://energiaestrategica.com/energiaestrategica/en/notes/4-de-cada-10-mwh-consumidos-en-argentina-ya-se-cubren-con-renovables</description>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 -0300</pubDate>
+      <guid isPermaLink="false">noticias-2026-12-27.mp3</guid>
+      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-27.mp3" length="5659629" type="audio/mpeg"/>
+      <itunes:duration>00:11:47</itunes:duration>
+    </item>
     <item>
       <title>Noticias del 26/12/2026</title>
       <description>Noticias del sábado 26/12/2026. Temas: mercados y dólar previos a Navidad, Milei (entrevista A24 y cadena nacional), monotributo 2027, auditoría de METR a Anthropic, chips de IA, explosión en planta química de Shanxi (China), tregua navideña en Ucrania y bombardeo a Kiev. Casilda, economistas, Ecobiz, agroquímicos, energía, pymes y Santa Fe sin material nuevo verificable. Día posterior a Navidad con poca actividad; boletines oficiales no revisados de forma directa.
@@ -54,34 +78,6 @@ Fuentes:
       <guid isPermaLink="false">noticias-2026-12-25.mp3</guid>
       <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-25.mp3" length="5942378" type="audio/mpeg"/>
       <itunes:duration>00:12:22</itunes:duration>
-    </item>
-    <item>
-      <title>Noticias del 24/12/2026</title>
-      <description>Noticias del jueves 24/12/2026. Temas: cadena nacional de Milei y Congreso (reforma electoral, Súper RIGI), mercados (riesgo país, reservas, EMAE), vencimientos ARCA, pymes (CAME noviembre), inteligencia artificial (Opus 5.6/Sonnet 5.6, OpenAI Voyager/GPT-Ada, restricción de chips), 2,4-D y drones, demanda eléctrica, minería (Súper RIGI), geopolítica (Trump/Irán, UE-Ucrania), seguridad de procesos (CSB, Catalyst Refiners). Casilda, economistas (salvo Zuchovicki, nota del 27/11), Ecobiz, Santa Fe, Vaca Muerta, renovables y química sin material nuevo verificable. Boletines oficiales no revisados de forma directa.
-
-Fuentes:
-- Ámbito, cadena nacional de Milei (22/12/2026): https://www.ambito.com/politica/javier-milei-grabo-la-cadena-nacional-situacion-economica-y-shock-externo-los-ejes-del-mensaje-n6358854/amp
-- La Gaceta, cadena nacional (22/12/2026): https://www.lagaceta.com.ar/nota/1168090/politica/cadena-nacional-javier-milei-en-vivo-segui-mensaje-fin-ano-presidente.html
-- La Capital, mercado y reservas (22/12/2026): https://www.lacapital.com.ar/economia/mercado-subio-el-riesgo-pais-y-las-reservas-cortaron-once-jornadas-alzas-n10299081.html
-- Invertir Online, Noticias de Mercado (rueda 22/12/2026): https://www.invertironline.com/posts/reportes/rdm-noticiasdemercado-22-12-2026
-- Página 12, riesgo país (23/12/2026, solo titular y bajada): https://www.pagina12.com.ar/2026/12/22/el-riesgo-pais-volvio-al-alza/
-- iProfesional, vencimientos ARCA (11/12/2026): https://www.iprofesional.com/impuestos/471760-arca-adelanta-vencimientos-de-impuestos-al-23-de-diciembre-cuales-son.amp
-- La Capital, ventas minoristas pyme CAME (6/12/2026): https://lacapital.com.ar/economia/las-ventas-minoristas-pymes-bajaron-12-interanual-noviembre-n10296108.html
-- La Nación / Europa Press, Opus 5.6 y Sonnet 5.6 (22/12/2026): https://www.lanacion.com.ar/tecnologia/anthropic-lanza-opus-56-y-sonnet-56-con-un-salto-en-rendimiento-aunque-limita-investigar-el-nid22122026/
-- DataCamp, OpenAI Voyager y GPT-Ada (actualizada 21/12/2026): https://www.datacamp.com/es/blog/openai-voyager-and-gpt-ada
-- Agrofy News, 2,4-D y aplicación aérea (25/11/2026): https://news.agrofy.com.ar/noticia/217059/no-se-puede-aplicar-24-d-aviones-ni-drones-aplicadores-aereos-piden-revisar-medida-senasa
-- Agrofy News, drones y deriva, Aapresid (2/12/2026): https://news.agrofy.com.ar/noticia/217105/50000-mas-3-millones-hectareas-drones-crecieron-muy-rapido-campo-todavia-falta-saber-cuanta-deriva-g
-- El Ancasti, demanda eléctrica Catamarca (22/12/2026): https://www.elancasti.com.ar/informacion-general/catamarca-quedo-al-borde-batir-su-record-historico-consumo-electrico-n628470
-- Reporte Minero, Súper RIGI (21/12/2026): https://www.reporteminero.cl/noticia/noticias/2026/12/argentina-super-rigi-mineria-inversiones-cobre-litio
-- O Povo / Agência Estado, Trump e Irán (22/12/2026): https://www.opovo.com.br/noticias/mundo/2026/12/22/trump-sugere-fim-proximo-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia.html
-- Euronews, cumbre UE (17/12/2026): https://es.euronews.com/2026/12/17/los-lideres-de-la-ue-responden-a-trump-nadie-quiere-mas-la-paz-que-ucrania
-- Chemical Processing, CSB y Catalyst Refiners (14/8/2026): https://www.chemicalprocessing.com/industrynews/news/55398212/csb-flags-decommissioning-hazards-after-fatal-west-virginia-h2s-release
-- iProfesional, Zuchovicki y 2027 (27/11/2026): https://www.iprofesional.com/economia/470249-inversiones-2027-que-oportunidades-ve-claudio-zuchovicki-en-argentina
-- La Capital, Casilda (24/4/2026, no contada como novedad): https://www.lacapital.com.ar/la-region/demoraron-un-adolescente-instigar-amenazas-falsas-una-escuela-casilda-n10255894.html</description>
-      <pubDate>Thu, 24 Dec 2026 06:00:00 -0300</pubDate>
-      <guid isPermaLink="false">noticias-2026-12-24.mp3</guid>
-      <enclosure url="https://raw.githubusercontent.com/griffaing-debug/resumen-noticias/main/episodios/noticias-2026-12-24.mp3" length="6518744" type="audio/mpeg"/>
-      <itunes:duration>00:13:34</itunes:duration>
     </item>
   </channel>
 </rss>
